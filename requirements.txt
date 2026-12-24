@@ -1,0 +1,11 @@
+faster-whisper
+speechbrain==1.1.2
+torch>=2.7.1
+torchaudio>=2.7.1
+silero-vad
+sounddevice
+soundfile
+numpy
+streamlit
+huggingface_hub
+jiwer

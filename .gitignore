@@ -1,0 +1,12 @@
+# Private add-ons folder
+.venv/
+
+# Downloaded speech models (too large for GitHub)
+models/
+
+# Registered voices (personal data)
+data/
+
+# Python temporary files
+__pycache__/
+*.pyc
