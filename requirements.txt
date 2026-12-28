@@ -1,11 +1,27 @@
-faster-whisper
-speechbrain==1.1.2
-torch>=2.7.1
-torchaudio>=2.7.1
-silero-vad
+# Web interface
+streamlit
+
+# Audio processing and microphone
+numpy
+scipy
 sounddevice
 soundfile
-numpy
-streamlit
+
+# Speech transcription
+faster-whisper
+
+# Speaker recognition
+speechbrain==1.1.2
+
+# Deep learning
+torch>=2.7.1
+torchaudio>=2.7.1
+
+# Voice activity detection
+silero-vad
+
+# Model downloading
 huggingface_hub
+
+# Transcription evaluation
 jiwer

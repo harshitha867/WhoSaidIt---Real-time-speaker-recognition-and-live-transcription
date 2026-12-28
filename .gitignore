@@ -1,12 +1,27 @@
-# Private add-ons folder
+# Virtual environment
 .venv/
+venv/
 
-# Downloaded speech models (too large for GitHub)
+# Downloaded speech models
 models/
 
-# Registered voices (personal data)
+# Registered voices and recordings
 data/
 
 # Python temporary files
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio test files
+*.wav
