@@ -10,6 +10,15 @@ Speakers can register their voices using an uploaded audio sample or a microphon
 
 The application performs speech processing and inference locally using downloaded open-source models, without relying on paid cloud APIs.
 
+
+## Demo Video
+
+Watch the project demonstration to see speaker registration, real-time transcription, speaker identification and the application's interface.
+
+**[Watch the WhoSaidIt? Demo](https://github.com/harshitha867/WhoSaidIt---Real-time-speaker-recognition-and-live-transcription/blob/main/demo/demo_video.mp4)**
+
+
+
 ## Key Features
 
 - **Real-time transcription:** Converts spoken English into text.
