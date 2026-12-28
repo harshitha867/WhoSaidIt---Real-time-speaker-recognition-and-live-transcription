@@ -10,14 +10,11 @@ Speakers can register their voices using an uploaded audio sample or a microphon
 
 The application performs speech processing and inference locally using downloaded open-source models, without relying on paid cloud APIs.
 
-
 ## Demo Video
 
 Watch the project demonstration to see speaker registration, real-time transcription, speaker identification and the application's interface.
 
 **[Watch the WhoSaidIt? Demo](https://github.com/harshitha867/WhoSaidIt---Real-time-speaker-recognition-and-live-transcription/blob/main/demo/demo_video.mp4)**
-
-
 
 ## Key Features
 
@@ -52,17 +49,11 @@ speaker-app/
 ├── requirements.txt
 ├── download_models.py
 ├── .gitignore
+├── .gitattributes
 ├── README.md
 │
-├── models/
-│   ├── faster-whisper-base.en/
-│   ├── faster-whisper-small.en/
-│   ├── spkrec-ecapa-voxceleb/
-│   └── speechbrain-cache/
-│
-├── data/
-│   ├── embeddings/
-│   └── recordings/
+├── demo/
+│   └── demo_video.mp4
 │
 ├── compare_speakers.py
 ├── identify_speaker.py
@@ -70,18 +61,21 @@ speaker-app/
 ├── speaker_registration.py
 ├── transcribe_audio.py
 │
-└── test_*.py
+├── test_microphone.py
+├── test_speaker.py
+├── test_transcription.py
+└── test_vad.py
 ```
 
-*The model and data directories are generated locally and are not included in the GitHub repository.*
+**Note:** The `models/` and `data/` directories are generated locally and excluded from the GitHub repository. Model weights are downloaded using `download_models.py`, while speaker embeddings and recordings are created during application use.
 
 ## Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd speaker-app
+git clone https://github.com/harshitha867/WhoSaidIt---Real-time-speaker-recognition-and-live-transcription.git
+cd WhoSaidIt---Real-time-speaker-recognition-and-live-transcription
 ```
 
 ### 2. Create a virtual environment
@@ -164,4 +158,3 @@ The repository includes separate scripts for testing individual components:
 ## Project Status
 
 Developed as an internship project demonstrating offline speech transcription, voice activity detection and speaker recognition using open-source machine learning models.
-
