@@ -14,7 +14,7 @@ The application performs speech processing and inference locally using downloade
 
 Watch the project demonstration to see speaker registration, real-time transcription, speaker identification and the application's interface.
 
-**[Watch the WhoSaidIt? Demo](https://github.com/harshitha867/WhoSaidIt---Real-time-speaker-recognition-and-live-transcription/blob/main/demo/demo_video.mp4)**
+**[Watch the WhoSaidIt? Demo](https://github.com/harshitha867/WhoSaidIt---Real-time-speaker-recognition-and-live-transcription/blob/main/demo/demo_video_final.mp4)**
 
 ## Key Features
 
